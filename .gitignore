@@ -1,0 +1,19 @@
+__pycache__/
+*.pyc
+venv/
+
+# Ignore ALL files inside the model folder to prevent large weight uploads
+model/
+
+# Ignore ALL mp3 files inside the songs folder
+songs/
+
+# Catch any miscellaneous large files
+*.hdf5
+*.h5
+*.pkl
+*.npy
+*.sqlite3
+.ipynb_checkpoints/
+# Ignore Windows executable binaries
+*.exe

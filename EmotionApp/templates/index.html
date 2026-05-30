@@ -1,0 +1,41 @@
+{% load static %}
+<html>
+<head>
+<title>Chatbot Emotion</title>
+<meta http-equiv="content-type" content="text/html; charset=utf-8" />
+<link href="{% static 'style.css' %}" rel="stylesheet" type="text/css" />
+</head>
+<style>
+body {
+  background-image: url("{% static 'images/back.jpg' %}");
+}
+</style>
+<body>
+<div class="main">
+  <div class="main_resize">
+    <div class="header">
+      <div class="logo">
+        <h1 align="center"><span>Chatbot Emotion Recognition & Music Recommendation</span><small></small></h1>
+      </div>
+    </div>
+    <div class="content">
+      <div class="content_bg">
+        <div class="menu_nav">
+         
+           <ul>
+      <li><a href="{% url 'index' %}"><font size="3" color="black">Home</a></li>
+       <li><a href="{% url 'TextChatbot' %}"><font size="3" color="black">Text Chatbot</a></li>
+      <li><a href="{% url 'VideoChatbot' %}"><font size="3" color="black">Webcam Chatbot</a></li>
+	  <li><a href="{% url 'VoiceChatbot' %}"><font size="3" color="black">Voice Chatbot</a></li>
+   </ul>
+         
+        </div>
+        <div class="hbg"><img src="{% static 'images/header_images.jpg' %}" width="1015" height="286" alt="" /></div>
+
+		       <p align="justify"><font size="3" style="font-family: Comic Sans MS" color="black">Chatbot Emotion Recognition & Music Recommendation
+</p>
+ 
+ <font size="3" color="black"><center>{{ data|safe }}</center></font><br/>
+		<img src="data:image/png;base64, {{ img }}" alt="" />
+  </body>
+</html>
